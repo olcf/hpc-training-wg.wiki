@@ -1,3 +1,5 @@
+## Resources
+
 ## Meeting Notes
 
 [2025-02-25](https://github.com/olcf/hpc-training-wg/wiki/2025%E2%80%9002%E2%80%9025)
